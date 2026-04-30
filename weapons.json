@@ -1,0 +1,103 @@
+[
+  {
+    "id": "agm65d",
+    "name": "AGM-65D Maverick",
+    "type": "Air-to-Ground Missile",
+    "guidance": "Imaging Infrared (IIR)",
+    "warhead": "125 lb shaped charge",
+    "range": "0.5 – 17 nm",
+    "compatibleAircraft": ["a10c"],
+    "employment": [
+      {
+        "phase": "Pre-Employment",
+        "steps": [
+          "Master Arm — ARM",
+          "SMS — verify AGM-65D selected",
+          "Seeker — WARM (allow 3 min)",
+          "TGP — ON, slew to target area"
+        ]
+      },
+      {
+        "phase": "Acquisition",
+        "steps": [
+          "Slew Maverick seeker to target",
+          "Verify seeker tracking — cross check with TGP",
+          "Range — confirm within employment envelope"
+        ]
+      },
+      {
+        "phase": "Employment",
+        "steps": [
+          "Master Arm — confirm ARM",
+          "Pickle — depress and hold",
+          "Assert escape maneuver"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "agm114k",
+    "name": "AGM-114K Hellfire II",
+    "type": "Air-to-Ground Missile",
+    "guidance": "Semi-Active Laser (SAL)",
+    "warhead": "Tandem HEAT",
+    "range": "0.4 – 4.3 nm",
+    "compatibleAircraft": ["ah64"],
+    "employment": [
+      {
+        "phase": "Pre-Employment",
+        "steps": [
+          "MASTER ARM — ARM",
+          "Selected weapon — verify HF on IHADSS",
+          "Laser codes — confirm match between shooter and designator"
+        ]
+      },
+      {
+        "phase": "Acquisition",
+        "steps": [
+          "TADS — slew to target",
+          "Lase to confirm range",
+          "Constraints — verify in envelope"
+        ]
+      },
+      {
+        "phase": "Employment",
+        "steps": [
+          "Trigger — second detent",
+          "Maintain laser on target through impact",
+          "Assert escape maneuver post-launch"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gau8",
+    "name": "GAU-8/A Avenger",
+    "type": "Cannon",
+    "guidance": "Ballistic / CCIP",
+    "warhead": "30mm PGU-14/B API",
+    "range": "0.3 – 1.2 nm effective",
+    "compatibleAircraft": ["a10c"],
+    "employment": [
+      {
+        "phase": "Pre-Employment",
+        "steps": [
+          "Master Arm — ARM",
+          "Gun — select via SMS",
+          "CCIP — confirm pipper displayed on HUD",
+          "Rounds remaining — verify on HUD"
+        ]
+      },
+      {
+        "phase": "Employment",
+        "steps": [
+          "Dive angle — 10-30 degrees recommended",
+          "Airspeed — 250-350 KIAS",
+          "Slew CCIP pipper onto target",
+          "Trigger — depress, 1-2 second burst",
+          "Pull off — minimum 1500 ft AGL"
+        ]
+      }
+    ]
+  }
+]
