@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 2,
+  "weapons": [
+    {
+      "id": "agm65d",
+      "name": "AGM-65D Maverick",
+      "type": "Air-to-Ground Missile",
+      "guidance": "Imaging Infrared (IIR)",
+      "warhead": "125 lb shaped charge",
+      "range": "0.5 – 17 nm",
+      "compatibleAircraft": ["a10c"],
+      "employment": {
+        "a10c": [
+          {
+            "phase": "Pre-Employment",
+            "steps": [
+              "Master Arm — ARM",
+              "SMS — verify AGM-65D selected",
+              "Seeker — WARM (allow 3 min)",
+              "TGP — ON, slew to target area"
+            ]
+          },
+          {
+            "phase": "Acquisition",
+            "steps": [
+              "Slew Maverick seeker to target",
+              "Verify seeker tracking — cross check with TGP",
+              "Range — confirm within employment envelope"
+            ]
+          },
+          {
+            "phase": "Employment",
+            "steps": [
+              "Master Arm — confirm ARM",
+              "Pickle — depress and hold",
+              "Assert escape maneuver"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "agm114k",
+      "name": "AGM-114K Hellfire II",
+      "type": "Air-to-Ground Missile",
+      "guidance": "Semi-Active Laser (SAL)",
+      "warhead": "Tandem HEAT",
+      "range": "0.4 – 4.3 nm",
+      "compatibleAircraft": ["ah64"],
+      "employment": {
+        "ah64": [
+          {
+            "phase": "Pre-Employment",
+            "steps": [
+              "MASTER ARM — ARM",
+              "Selected weapon — verify HF on IHADSS",
+              "Laser codes — confirm match between shooter and designator"
+            ]
+          },
+          {
+            "phase": "Acquisition",
+            "steps": [
+              "TADS — slew to target",
+              "Lase to confirm range",
+              "Constraints — verify in envelope"
+            ]
+          },
+          {
+            "phase": "Employment",
+            "steps": [
+              "Trigger — second detent",
+              "Maintain laser on target through impact",
+              "Assert escape maneuver post-launch"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "gau8",
+      "name": "GAU-8/A Avenger",
+      "type": "Cannon",
+      "guidance": "Ballistic / CCIP",
+      "warhead": "30mm PGU-14/B API",
+      "range": "0.3 – 1.2 nm effective",
+      "compatibleAircraft": ["a10c"],
+      "employment": {
+        "a10c": [
+          {
+            "phase": "Pre-Employment",
+            "steps": [
+              "Master Arm — ARM",
+              "Gun — select via SMS",
+              "CCIP — confirm pipper displayed on HUD",
+              "Rounds remaining — verify on HUD"
+            ]
+          },
+          {
+            "phase": "Employment",
+            "steps": [
+              "Dive angle — 10-30 degrees recommended",
+              "Airspeed — 250-350 KIAS",
+              "Slew CCIP pipper onto target",
+              "Trigger — depress, 1-2 second burst",
+              "Pull off — minimum 1500 ft AGL"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "gbu12",
+      "name": "GBU-12 Paveway II",
+      "type": "Laser-Guided Bomb",
+      "guidance": "Semi-Active Laser (SAL)",
+      "warhead": "Mk-82 500 lb GP",
+      "range": "Release-dependent (typ. 4-8 nm from altitude)",
+      "compatibleAircraft": ["a10c", "fa18c"],
+      "employment": {
+        "a10c": [
+          {
+            "phase": "Pre-Employment",
+            "steps": [
+              "Master Arm — ARM",
+              "DSMS — select GBU-12 profile, verify CCRP",
+              "TGP — ON, laser code verified",
+              "Laser — ARM"
+            ]
+          },
+          {
+            "phase": "Acquisition",
+            "steps": [
+              "TGP — slew to target, set SPI (TMS Forward Long)",
+              "Point or Area track as appropriate",
+              "Verify solution cues on HUD"
+            ]
+          },
+          {
+            "phase": "Employment",
+            "steps": [
+              "Fly ASL — center azimuth steering line",
+              "Pickle — depress and hold through release cue",
+              "Lase — fire laser through impact (auto-lase or manual)",
+              "Verify impact, cease lase"
+            ]
+          }
+        ],
+        "fa18c": [
+          {
+            "phase": "Pre-Employment",
+            "steps": [
+              "Master Arm — ARM",
+              "Stores page — select GBU-12, AUTO delivery",
+              "FLIR — ON, laser code verified",
+              "LTD/R switch — ARM"
+            ]
+          },
+          {
+            "phase": "Acquisition",
+            "steps": [
+              "FLIR — slew TDC to target, designate (TDC depress)",
+              "Verify target designation on HUD/HSI",
+              "Confirm release cue and time-to-go"
+            ]
+          },
+          {
+            "phase": "Employment",
+            "steps": [
+              "Fly ASL — center azimuth steering line",
+              "Pickle — depress and hold through auto release",
+              "Lase — trigger to fire laser through impact (or auto-lase set)",
+              "Verify impact, cease lase"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
